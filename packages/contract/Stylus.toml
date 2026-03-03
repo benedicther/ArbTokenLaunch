@@ -1,0 +1,8 @@
+[workspace]
+
+[contract]
+name = "tokenlaunch"
+
+[workspace.networks.arbitrum-one]
+endpoint = "https://arb1.arbitrum.io/rpc"
+chain-id = 42161

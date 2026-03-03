@@ -1,0 +1,14 @@
+{
+  "name": "tokenlaunch-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/frontend"
+  ],
+  "scripts": {
+    "dev": "cd packages/frontend && npm run dev",
+    "build": "cd packages/frontend && npm run build",
+    "deploy:contract": "cd packages/contract && bash deploy.sh",
+    "install:all": "cd packages/frontend && npm install --legacy-peer-deps"
+  }
+}
